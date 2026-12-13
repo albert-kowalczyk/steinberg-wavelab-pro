@@ -123,3 +123,4 @@ Yes, the Batch Processor can monitor a folder and process incoming files automat
 Steinberg, WaveLab, and Cubase are trademarks of Steinberg Media Technologies GmbH. Windows is a trademark of Microsoft Corporation. Product names and menu labels referenced here reflect current documented behavior and may change between releases.
 
 <!-- m:4eff558c76 -->
+
